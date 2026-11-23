@@ -169,6 +169,7 @@ Descriptors
         Dissonant
             Dissonant::mood
             Skronky::mood
+        Droning::mood
         Eclectic::mood
         Four on the floor::mood
         Fuzzy::mood
@@ -317,7 +318,9 @@ Descriptors
         Fishing::mood
         Flirting::mood
         Folklore::mood
-        Food::mood
+        Food
+            Food::mood
+            Confectionery::mood
         Freedom::mood
         Friendship::mood
         Gender
@@ -513,6 +516,7 @@ Descriptors
         Vehicles
             Vehicles::mood
             Cars::mood
+            Motorcycles::mood
             Trains::mood
             Trucks::mood
         Vengeance::mood
@@ -543,6 +547,7 @@ Descriptors
         Gang vocals::mood
         Harsh vocals
             Harsh vocals::mood
+            Fry screaming::mood
             Growling
                 Growling::mood
                 Gurgling vocals::mood
@@ -1161,6 +1166,7 @@ Genres
                 Lento violento::genre
                 Neo Rave::genre
                 NRG::genre
+                Nu Style Gabber::genre
                 UK Hard House
                     UK Hard House::genre
                     Scouse House
@@ -1686,6 +1692,7 @@ Genres
                 Lento violento::genre
                 Neo Rave::genre
                 NRG::genre
+                Nu Style Gabber::genre
                 UK Hard House
                     UK Hard House::genre
                     Scouse House
@@ -3572,11 +3579,11 @@ Genres
             Synth Funk
                 Synth Funk::genre
                 Minneapolis Sound::genre
-        New Orleans R&B::genre
         Rhythm & Blues
             Rhythm & Blues::genre
             British Rhythm & Blues::genre
             Doo-Wop::genre
+            New Orleans Rhythm & Blues::genre
             Swamp Pop::genre
             Twist::genre
             West Side Sound::genre
@@ -6325,7 +6332,7 @@ Genres
                     Cajun Music::genre
                     Traditional Cajun Music::genre
                 New Orleans Brass Band::genre
-                New Orleans R&B::genre
+                New Orleans Rhythm & Blues::genre
                 Swamp Blues::genre
                 Swamp Pop::genre
                 Zydeco
@@ -8329,6 +8336,7 @@ Scenes & Movements
     Red Dirt::genre
     Riot Grrrl::genre
     Road Rap::genre
+    Rock & Roll Revival::genre
     Rock Against Racism::genre
     Rock barrial::genre
     Rock in Opposition::genre
@@ -8412,6 +8420,7 @@ Scenes & Movements
         Visual kei::genre
         Kote kei::genre
         Nagoya kei::genre
+        Osare kei::genre
         Soft Visual::genre
     Vixa::genre
     Vocaloid Scene
