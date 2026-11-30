@@ -218,6 +218,7 @@ Descriptors
                 Freestyle::mood
                 Jamming::mood
             Mixed meter::mood
+            Modal harmony::mood
             Polyrhythm::mood
             Swing rhythm::mood
             Through-composed::mood
@@ -539,6 +540,7 @@ Descriptors
             Mining::mood
     Vocals
         Androgynous vocals::mood
+        Animal vocalist::mood
         Belting::mood
         Crooning::mood
         Deadpan::mood
@@ -3140,6 +3142,7 @@ Genres
             Operetta::genre
             Kalon'ny fahiny::genre
         Piosenka aktorska::genre
+        Polski kabaret::genre
         Revue::genre
         Rock Musical::genre
         Show Tunes::genre
@@ -5626,6 +5629,7 @@ Genres
                     Oberek::genre
                     Polish Goral Music::genre
                 Polonaise::genre
+                Polski kabaret::genre
             Renaissance Music
                 Renaissance Music::genre
                 Contenance angloise::genre
@@ -7541,6 +7545,7 @@ Genres
             Garage Rock Revival::genre
         Glam Rock
             Glam Rock::genre
+            Bovver Rock::genre
             Glam Punk::genre
         Hard Rock
             Hard Rock::genre
@@ -7962,6 +7967,7 @@ Genres
                     Chap Hop::genre
                 Comedy Rock::genre
                 Scrumpy and Western::genre
+            Polski kabaret::genre
             Prank Call::genre
             Sketch Comedy::genre
             Stand-Up Comedy::genre
