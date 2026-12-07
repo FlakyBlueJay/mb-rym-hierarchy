@@ -361,6 +361,7 @@ Descriptors
         Horror
             Horror::mood
             Cosmic horror::mood
+        Hunting::mood
         Ideology
             Ideology::mood
             Anticonsumerism::mood
@@ -454,7 +455,6 @@ Descriptors
                 Cats::mood
                 Dogs::mood
                 Horses::mood
-                Hunting::mood
                 Pets::mood
             Evironmentalism::mood
             Plants
@@ -584,6 +584,7 @@ Genres
             Dark Ambient::genre
             Black Ambient::genre
             Ritual Ambient::genre
+        Fourth World::genre
         Space Ambient::genre
         Tribal Ambient::genre
     Blues
@@ -1147,6 +1148,7 @@ Genres
             Hard Dance
                 Hard Dance::genre
                 Deutscher Krach::genre
+                Frenchcore::genre
                 Hard Trance::genre
                 Hardstyle
                     Hardstyle::genre
@@ -1673,6 +1675,7 @@ Genres
             Hard Dance
                 Hard Dance::genre
                 Deutscher Krach::genre
+                Frenchcore::genre
                 Hard Trance::genre
                 Hardstyle
                     Hardstyle::genre
@@ -3145,7 +3148,9 @@ Genres
         Polski kabaret::genre
         Revue::genre
         Rock Musical::genre
-        Show Tunes::genre
+        Show Tunes
+            Show Tunes::genre
+            Industrial Musical::genre
         Siffleur::genre
         Singspiel::genre
         Vaudeville
@@ -4929,6 +4934,7 @@ Genres
                 Bashment Soca::genre
                 Chutney Soca::genre
                 Dennery Segment::genre
+                Groovy Soca::genre
                 Power Soca::genre
                 Rapso::genre
             Steel Band::genre
@@ -8345,6 +8351,7 @@ Scenes & Movements
     Rock & Roll Revival::genre
     Rock Against Racism::genre
     Rock barrial::genre
+    Rock bravú::genre
     Rock in Opposition::genre
     Rock Kapak::genre
     Rock radical vasco::genre
