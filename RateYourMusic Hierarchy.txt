@@ -625,6 +625,7 @@ Genres
                 Baisha xiyue::genre
                 Chinese Literati Music::genre
                 Dongjing::genre
+                Kunqu Opera::genre
                 Yanyue::genre
                 Yayue::genre
             Japanese Classical Music
@@ -691,6 +692,7 @@ Genres
                 Tarana::genre
                 Thumri::genre
             Odissi Classical Music::genre
+            Yakshagana::genre
         Southeast Asian Classical Music
             Southeast Asian Classical Music::genre
             Burmese Classical Music::genre
@@ -2669,7 +2671,9 @@ Genres
                 Burushaski Folk Music::genre
                 Dohori::genre
                 Gujarati Folk Music::genre
-                Kannada Folk Music::genre
+                Kannada Folk Music
+                    Kannada Folk Music::genre
+                    Yakshagana::genre
                 Kirtan
                     Kirtan::genre
                     Shabad kirtan::genre
@@ -3047,8 +3051,11 @@ Genres
             Melodic Black Metal::genre
             Pagan Black Metal::genre
             Symphonic Black Metal::genre
+            Unblack Metal::genre
             War Metal::genre
-        Christian Metal::genre
+        Christian Metal
+            Christian Metal::genre
+            Unblack Metal::genre
         Death Metal
             Death Metal::genre
             Brutal Death Metal
@@ -3145,7 +3152,6 @@ Genres
             Operetta::genre
             Kalon'ny fahiny::genre
         Piosenka aktorska::genre
-        Polski kabaret::genre
         Revue::genre
         Rock Musical::genre
         Show Tunes
@@ -4080,6 +4086,7 @@ Genres
                         Baisha xiyue::genre
                         Chinese Literati Music::genre
                         Dongjing::genre
+                        Kunqu Opera::genre
                         Yanyue::genre
                         Yayue::genre
                     Chinese Folk Music
@@ -4126,6 +4133,7 @@ Genres
                         Baisha xiyue::genre
                         Chinese Literati Music::genre
                         Dongjing::genre
+                        Kunqu Opera::genre
                         Yanyue::genre
                         Yayue::genre
                     Japanese Classical Music
@@ -4335,6 +4343,7 @@ Genres
                         Tarana::genre
                         Thumri::genre
                     Odissi Classical Music::genre
+                    Yakshagana::genre
                 South Asian Folk Music
                     South Asian Folk Music::genre
                     Assamese Folk Music
@@ -4350,7 +4359,9 @@ Genres
                     Burushaski Folk Music::genre
                     Dohori::genre
                     Gujarati Folk Music::genre
-                    Kannada Folk Music::genre
+                    Kannada Folk Music
+                        Kannada Folk Music::genre
+                        Yakshagana::genre
                     Kirtan
                         Kirtan::genre
                         Shabad kirtan::genre
@@ -5635,7 +5646,6 @@ Genres
                     Oberek::genre
                     Polish Goral Music::genre
                 Polonaise::genre
-                Polski kabaret::genre
             Renaissance Music
                 Renaissance Music::genre
                 Contenance angloise::genre
@@ -7330,7 +7340,9 @@ Genres
                 Burushaski Folk Music::genre
                 Dohori::genre
                 Gujarati Folk Music::genre
-                Kannada Folk Music::genre
+                Kannada Folk Music
+                    Kannada Folk Music::genre
+                    Yakshagana::genre
                 Kirtan
                     Kirtan::genre
                     Shabad kirtan::genre
@@ -7652,8 +7664,11 @@ Genres
                 Melodic Black Metal::genre
                 Pagan Black Metal::genre
                 Symphonic Black Metal::genre
+                Unblack Metal::genre
                 War Metal::genre
-            Christian Metal::genre
+            Christian Metal
+                Christian Metal::genre
+                Unblack Metal::genre
             Death Metal
                 Death Metal::genre
                 Brutal Death Metal
@@ -8415,6 +8430,7 @@ Scenes & Movements
     The New Thing::genre
     The Sound of Young Scotland::genre
     The Wave::genre
+    Tokyo Rockers::genre
     Topanga Canyon Scene::genre
     Tropicália::genre
     Tropicanibalismo::genre
