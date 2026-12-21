@@ -184,9 +184,11 @@ Descriptors
         Monophonic::mood
         Muffled::mood
         Noisy::mood
+        Percussive::mood
         Piercing::mood
         Polyphonic::mood
         Progressive::mood
+        Propulsive::mood
         Raw::mood
         Repetitive::mood
         Rhythmic
@@ -5931,6 +5933,7 @@ Genres
                         Cumbia norteña mexicana::genre
                         Duranguense::genre
                         Movimiento Alterado::genre
+                        Norteño banda::genre
                         Sierreño
                             Sierreño::genre
                             Corrido tumbado::genre
@@ -8302,6 +8305,7 @@ Scenes & Movements
     Neue Deutsche Welle::genre
     Neue Neue Deutsche Welle::genre
     Neue Volksmusik::genre
+    New Acoustic Movement::genre
     New Brunswick Basement Scene::genre
     New Direction::genre
     New London Jazz::genre
@@ -8406,6 +8410,7 @@ Scenes & Movements
     Shimokita-kei::genre
     Siberian Punk::genre
     Socialist Realism::genre
+    Sound of Cologne::genre
     SoundClown::genre
     Southern Hip Hop
         Southern Hip Hop::genre
